@@ -27,9 +27,22 @@ ZIPA small, int8 (70 MB). It hears the sounds of any language and writes them in
 
 Source: unchanged files from [`sherpa-onnx-zipa-small-crctc-multi-lang-int8-2026-02-12.tar.bz2`](https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipa-small-crctc-multi-lang-int8-2026-02-12.tar.bz2) of [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx). The model is [ZIPA](https://github.com/lingjzhu/zipa) by Zhu, Samir, Chodroff and Mortensen.
 
+## Dictionaries
+
+### `name-readings-2026-12-16`
+
+How names with Chinese characters are said, for *Settings → Voice Search → Name Readings*. They are not speech models: they work together with ZIPA.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| [`ja.tsv.gz`](https://github.com/ClassyPlayer/voice-models/releases/download/name-readings-2026-12-16/ja.tsv.gz) (Japanese) | 3324568 | `d3a51d21010ec47ef3405693527daee9f5e4c3e79fded8f3aef5962d515a284c` |
+| [`zh.tsv.gz`](https://github.com/ClassyPlayer/voice-models/releases/download/name-readings-2026-12-16/zh.tsv.gz) (Chinese) | 151951 | `dc7ad292674a067a59a0166f33d312c629596b23ccdbb28abc3bdde06584b92a` |
+
+Source: made with [`build_readings.py`](https://github.com/ClassyPlayer/Classy/blob/main/tools/voice_search/build_readings.py). `ja.tsv.gz` is from ENAMDICT, JMdict and KANJIDIC2 of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/). `zh.tsv.gz` is from [pinyin-data](https://github.com/mozillazg/pinyin-data) and [phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data).
+
 ## Install by hand
 
-1. Download the files of one model (from its table).
+1. Download the files of one model (from its table). The dictionaries cannot be installed by hand.
 2. Copy them to a folder named `Voice` at the top of the internal storage or the SD card of the player.
 3. On the player, turn on Voice Search in Settings.
 
@@ -41,4 +54,4 @@ Source: unchanged files from [`sherpa-onnx-zipa-small-crctc-multi-lang-int8-2026
 
 ## Licence
 
-The English Moonshine models have the [MIT License](LICENSE), copyright Useful Sensors, Inc. (dba Moonshine AI). ZIPA has the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. Each release has the licence of its model. The Moonshine models for other languages have a different licence and are not here.
+The English Moonshine models have the [MIT License](LICENSE), copyright Useful Sensors, Inc. (dba Moonshine AI). ZIPA has the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. The Japanese dictionary is the property of the Electronic Dictionary Research and Development Group and is used in conformance with the Group's [licence](https://www.edrdg.org/edrdg/licence.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); the Chinese one is from data with the MIT License. Each release has the licence of its files. The Moonshine models for other languages have a different licence and are not here.
